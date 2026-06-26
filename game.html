@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Django Guessing Game</title>
+</head>
+<body>
+<h1>Number Guessing Game</h1>
+<p><strong>{{message}}</strong></p>
+<form method="POST">
+  {% csrf_token %}
+  <input type="number" name="guess_input" min="1" max="20" required>
+  <button type="submit">submit Guess</button>
+</form>
+</body>
+</html>
+  
